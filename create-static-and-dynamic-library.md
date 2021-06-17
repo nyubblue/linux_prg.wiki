@@ -8,7 +8,7 @@ dll.c           => gcc -c dll.c -o dll.o                    ->> create dll.o
 dll_util.c      => gcc -c dll_util.c -o dll_util.o          ->> create dll_util.o
 
 create static library : ar rs <destination (.a)>  <object file lib (.o)> <object file (.o)>
-* example:  **ar rs dll_util.a dll_util.o **
+* example:  ar rs dll_util.a dll_util.o 
 
 
 create dynamic library: 
